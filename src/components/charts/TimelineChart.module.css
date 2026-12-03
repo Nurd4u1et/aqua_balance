@@ -1,0 +1,5 @@
+.card { padding: 1.2rem; border: 1px solid var(--border); border-radius: var(--radius-md); background: var(--surface); }
+.header { display: flex; align-items: start; justify-content: space-between; gap: 1rem; }.eyebrow { margin: 0; color: var(--teal-dark); font-size: .6rem; letter-spacing: .12em; font-weight: 750; }.header h3 { margin: .35rem 0 0; font-size: 1.05rem; }
+.header label { display: grid; gap: .3rem; color: var(--muted); font-size: .65rem; }.header select { padding: .45rem .55rem; border: 1px solid var(--border); border-radius: 6px; color: var(--text); background: var(--surface); font-size: .72rem; }
+.chart { width: 100%; height: 270px; margin-top: .8rem; }
+@media (max-width: 500px) { .header { flex-direction: column; }.chart { height: 240px; } }

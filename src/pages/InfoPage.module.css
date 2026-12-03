@@ -1,0 +1,12 @@
+.page { max-width: 920px; padding: clamp(3rem, 8vw, 6.5rem) 0 2rem; margin: 0 auto; }
+.eyebrow { color: var(--teal-dark); letter-spacing: .14em; font-size: .7rem; font-weight: 750; }
+.page h1 { margin: 1rem 0; font-size: clamp(2.4rem, 5vw, 4.3rem); line-height: 1.05; letter-spacing: -.06em; font-weight: 570; }
+.page h1 em { font-weight: 400; color: var(--teal-dark); }
+.lead { max-width: 650px; color: var(--muted); font-size: 1.1rem; line-height: 1.8; }
+.grid { margin-top: 4rem; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.grid article { border-top: 1px solid var(--border); padding: 1.2rem .3rem 1rem 0; }
+.grid article span { color: var(--teal-dark); font-size: .7rem; letter-spacing: .08em; }
+.grid h2 { margin: .8rem 0 .5rem; font-size: 1.05rem; }
+.grid p, .note { color: var(--muted); font-size: .86rem; line-height: 1.7; }
+.note { margin-top: 3rem; padding: 1rem 1.2rem; border-left: 2px solid var(--teal); background: var(--surface-soft); }
+@media (max-width: 650px) { .grid { grid-template-columns: 1fr; margin-top: 2.5rem; gap: .5rem; } }

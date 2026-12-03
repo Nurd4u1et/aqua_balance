@@ -1,0 +1,18 @@
+.button {
+  width: 100%;
+  min-height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .7rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--text);
+  background: var(--surface);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.button svg { width: 19px; height: 19px; }
+.button:hover:not(:disabled) { background: var(--surface-soft); }
+.button:disabled { opacity: .55; cursor: not-allowed; }

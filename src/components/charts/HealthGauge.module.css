@@ -1,0 +1,5 @@
+.card { display: flex; flex-direction: column; align-items: center; gap: .35rem; padding: 1.2rem; border: 1px solid var(--border); border-radius: var(--radius-md); background: var(--surface); }
+.gauge { width: 150px; height: 150px; display: grid; place-items: center; border-radius: 50%; background: conic-gradient(var(--teal) var(--score), var(--surface-soft) 0); }
+.center { width: 118px; height: 118px; display: flex; flex-direction: column; align-items: center; justify-content: center; border-radius: 50%; color: var(--text); background: var(--surface); }
+.center strong { font-size: 2.4rem; line-height: 1; letter-spacing: -.06em; }.center span { margin-top: .3rem; color: var(--muted); font-size: .65rem; }
+.card > p { margin: .4rem 0 0; color: var(--muted); font-size: .58rem; letter-spacing: .12em; font-weight: 700; }.grade { color: var(--teal-dark); font-size: .9rem; }

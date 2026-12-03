@@ -1,0 +1,5 @@
+.wrapper { display: inline-flex; align-items: center; justify-content: center; gap: .75rem; color: var(--muted); padding: 1.5rem; }
+.fullPage { min-height: 70vh; display: flex; flex-direction: column; }
+.spinner { width: 23px; height: 23px; border: 2px solid var(--border); border-top-color: var(--teal); border-radius: 50%; animation: spin .8s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .spinner { animation-duration: 2s; } }

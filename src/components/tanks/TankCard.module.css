@@ -1,0 +1,9 @@
+.card { border: 1px solid var(--border); border-radius: var(--radius-md); background: var(--surface); transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
+.card:hover { transform: translateY(-2px); border-color: color-mix(in srgb, var(--teal) 45%, var(--border)); box-shadow: var(--shadow-sm); }
+.link { display: block; padding: 1.15rem; }
+.top { display: flex; justify-content: space-between; color: var(--teal-dark); font-size: .65rem; text-transform: capitalize; letter-spacing: .07em; }
+.link h2 { margin: 1.25rem 0 .35rem; font-size: 1.15rem; letter-spacing: -.035em; }
+.settings { margin: 0; color: var(--muted); font-size: .74rem; }.settings i { padding: 0 .22rem; font-style: normal; }
+.bottom { display: flex; align-items: center; justify-content: space-between; gap: .5rem; margin-top: 1rem; padding-top: .8rem; border-top: 1px solid var(--border); color: var(--muted); font-size: .72rem; }
+.bottom strong { color: var(--text); font-size: .9rem; }.bottom small { display: block; color: var(--teal-dark); font-size: .62rem; font-weight: 650; text-align: right; }
+.pending { color: var(--muted); font-size: .66rem; }

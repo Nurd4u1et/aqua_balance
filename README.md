@@ -154,4 +154,3 @@ AquaBalance uses a deployed API for species data and all simulation results. Rea
 - Extend `validateTank` with a new range and cover both valid and invalid values with a small test.
 - Explain the request ID and abort cleanup in `useSpeciesQuery`.
 - Add one API response property to its JSDoc model and render it in `SpeciesDetailsPage` without inventing a fallback value.
-

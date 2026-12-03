@@ -1,0 +1,7 @@
+.wrapper { display: inline-flex; flex-direction: column; align-items: start; gap: .25rem; }
+.wrapper button { display: inline-flex; align-items: center; justify-content: center; gap: .45rem; padding: .55rem .75rem; border: 1px solid var(--border); border-radius: 999px; color: var(--text); background: var(--surface); font-size: .76rem; font-weight: 650; cursor: pointer; }
+.wrapper button:hover { border-color: var(--teal); color: var(--teal-dark); }
+.wrapper button span:first-child { color: #d96c75; font-size: 1rem; }
+.wrapper button.saved { border-color: color-mix(in srgb, #d96c75 35%, var(--border)); background: color-mix(in srgb, #d96c75 9%, var(--surface)); }
+.compact button { width: 34px; height: 34px; padding: 0; font-size: 1.2rem; }
+.error { color: #b3444d; font-size: .68rem; }

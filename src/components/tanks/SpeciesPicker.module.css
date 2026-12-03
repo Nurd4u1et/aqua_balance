@@ -1,0 +1,11 @@
+.picker { margin-top: 1rem; padding: 1rem; border: 1px solid var(--border); border-radius: var(--radius-md); background: var(--surface-soft); }
+.header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.header p { margin: 0 0 .25rem; color: var(--teal-dark); font-size: .59rem; letter-spacing: .12em; font-weight: 750; }.header h3 { margin: 0; font-size: .98rem; }
+.header label, .search { display: grid; gap: .35rem; color: var(--muted); font-size: .68rem; font-weight: 600; }
+.header input, .search input { padding: .55rem .65rem; border: 1px solid var(--border); border-radius: 6px; color: var(--text); background: var(--surface); font-size: .78rem; }
+.header input { width: 82px; }.search { margin-top: 1rem; }
+.results { max-height: 320px; overflow: auto; margin: .7rem 0 0; padding: 0; list-style: none; border-top: 1px solid var(--border); }
+.results li { display: flex; align-items: center; justify-content: space-between; gap: .8rem; padding: .65rem .1rem; border-bottom: 1px solid var(--border); }
+.results li > div { display: grid; gap: .22rem; }.results strong { font-size: .75rem; }.results span { color: var(--muted); font-size: .64rem; text-transform: capitalize; }
+.results button { padding: .45rem .72rem; border: 1px solid var(--border); border-radius: 999px; color: var(--teal-dark); background: var(--surface); font-size: .68rem; font-weight: 700; cursor: pointer; }.results button:disabled { opacity: .5; cursor: wait; }
+.message, .error { color: var(--muted); font-size: .74rem; }.error { color: #b3444d; }

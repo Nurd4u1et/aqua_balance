@@ -1,0 +1,15 @@
+.placeholder { position: relative; min-height: 145px; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; padding: 1rem; color: #173e46; background: radial-gradient(circle at 75% 20%, rgba(255,255,255,.75), transparent 35%), linear-gradient(145deg, #dff2ee, #a9d9d1); }
+.placeholder.plant { background: radial-gradient(circle at 75% 20%, rgba(255,255,255,.65), transparent 35%), linear-gradient(145deg, #e8f0dc, #acd3ae); }
+.placeholder.invertebrate { background: radial-gradient(circle at 75% 20%, rgba(255,255,255,.65), transparent 35%), linear-gradient(145deg, #f3e7d4, #d9c1a3); }
+.placeholder.amphibian { background: radial-gradient(circle at 75% 20%, rgba(255,255,255,.65), transparent 35%), linear-gradient(145deg, #e9e9d9, #bfceb0); }
+.label { z-index: 1; font-size: .58rem; font-weight: 750; letter-spacing: .14em; }
+.name { z-index: 1; max-width: 75%; font-size: 1.25rem; line-height: 1.1; }
+.caption { z-index: 1; font-size: .58rem; opacity: .72; }
+.orbit { position: absolute; width: 170px; height: 170px; right: -20px; top: -35px; border: 1px solid rgba(16, 92, 100, .3); border-radius: 50%; }
+.orbit::before, .orbit::after { content: ''; position: absolute; inset: 14px; border: 1px solid rgba(16, 92, 100, .22); border-radius: 50%; }
+.orbit::after { inset: 29px; }
+.large { min-height: 380px; padding: 1.5rem; border-radius: var(--radius-lg); }
+.large .name { font-size: 2rem; }.large .label { font-size: .7rem; }.large .caption { font-size: .7rem; }
+.image { display: block; width: 100%; height: 145px; object-fit: cover; }
+.largeImage { height: 380px; border-radius: var(--radius-lg); }
+@media (max-width: 650px) { .large { min-height: 270px; }.largeImage { height: 270px; } }

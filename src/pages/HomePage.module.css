@@ -1,0 +1,53 @@
+.page { padding-top: 2.8rem; }
+.hero { min-height: 520px; display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 2rem; }
+.copy { padding: 2rem 0 3rem; max-width: 580px; }
+.eyebrow, .sectionLabel { color: var(--teal-dark); letter-spacing: .14em; font-size: .68rem; font-weight: 750; }
+.eyebrow { display: flex; align-items: center; gap: .6rem; }
+.eyebrow span { width: 19px; height: 1px; background: var(--teal); }
+.copy h1 { margin: 1.35rem 0 1.25rem; font-size: clamp(2.8rem, 5.2vw, 5rem); letter-spacing: -.065em; line-height: 1.02; font-weight: 570; color: var(--text); }
+.copy h1 em { color: var(--teal-dark); font-weight: 400; }
+.intro { max-width: 460px; color: var(--muted); font-size: 1.04rem; line-height: 1.75; }
+.buttons { margin-top: 1.8rem; display: flex; align-items: center; gap: 1.35rem; }
+.primary { display: inline-flex; align-items: center; gap: 1.1rem; border-radius: 999px; padding: .9rem 1.25rem; color: #fff; background: var(--navy); font-size: .88rem; font-weight: 650; box-shadow: var(--shadow-sm); transition: transform .2s ease, background .2s ease; }
+.primary:hover { background: var(--teal-dark); transform: translateY(-2px); }
+.primary span { font-size: 1.15rem; }
+.secondary { font-size: .86rem; font-weight: 650; color: var(--text); border-bottom: 1px solid var(--teal); padding-bottom: .2rem; }
+.note { margin-top: 3.2rem; display: flex; gap: .7rem; align-items: center; color: var(--muted); font-size: .79rem; }
+.noteIcon { width: 26px; height: 26px; display: grid; place-items: center; border-radius: 50%; color: var(--teal-dark); background: var(--surface-soft); }
+.art { position: relative; min-height: 470px; display: grid; place-items: center; }
+.orbit { position: absolute; width: min(90%, 440px); aspect-ratio: 1; border: 1px solid var(--border); border-radius: 50%; }
+.orbit::before, .orbit::after { content: ''; position: absolute; border: 1px solid var(--border); border-radius: 50%; inset: 8%; }
+.orbit::after { inset: 16%; }
+.sunlight { position: absolute; width: 56%; aspect-ratio: 1; top: 2%; right: 3%; border-radius: 50%; background: radial-gradient(circle, color-mix(in srgb, var(--aqua) 34%, transparent), transparent 70%); }
+.tank { position: relative; width: min(81%, 370px); height: 330px; overflow: hidden; border: 1px solid color-mix(in srgb, var(--teal) 42%, var(--border)); border-radius: 7px 7px 26px 26px; background: linear-gradient(180deg, color-mix(in srgb, var(--aqua) 18%, var(--surface)) 0%, color-mix(in srgb, var(--teal) 14%, var(--surface)) 55%, color-mix(in srgb, #b7a174 22%, var(--surface)) 100%); box-shadow: 0 28px 65px rgba(10, 66, 79, .16), inset 0 0 50px rgba(68, 178, 164, .12); }
+.tank::before { content: ''; position: absolute; inset: 0; background: linear-gradient(112deg, rgba(255,255,255,.28), transparent 34%); z-index: 1; pointer-events: none; }
+.waterline { position: absolute; top: 14%; left: 0; right: 0; height: 1px; background: rgba(56, 151, 153, .22); box-shadow: 0 3px 8px rgba(25, 115, 125, .08); }
+.plant { position: absolute; bottom: 13%; width: 60px; height: 170px; border-bottom: 0; }
+.plant i { position: absolute; bottom: 0; left: 50%; display: block; width: 18px; height: 112px; border: 1px solid rgba(36, 126, 104, .5); border-radius: 100% 0 100% 0; background: linear-gradient(120deg, rgba(109, 173, 123, .48), rgba(42, 131, 112, .2)); transform-origin: bottom center; }
+.plant i:nth-child(1) { transform: rotate(-35deg); height: 110px; }
+.plant i:nth-child(2) { transform: rotate(-13deg); height: 145px; }
+.plant i:nth-child(3) { transform: rotate(13deg); height: 125px; }
+.plant i:nth-child(4) { transform: rotate(35deg); height: 100px; }
+.plantOne { left: 12%; }.plantTwo { right: 8%; transform: scale(.72); bottom: 8%; }
+.stone { position: absolute; bottom: 9%; width: 80px; height: 40px; border-radius: 52% 48% 36% 44%; background: linear-gradient(145deg, #d9c7a0, #a99a7c); opacity: .78; }
+.stoneOne { left: 33%; }.stoneTwo { right: 26%; width: 56px; height: 30px; }
+.fish { position: absolute; width: 68px; height: 34px; border-radius: 55% 45% 45% 55%; background: linear-gradient(145deg, #efb870, #d98559); box-shadow: 0 5px 12px rgba(80, 84, 64, .12); }
+.fish::after { content: ''; position: absolute; right: -15px; top: 5px; border-top: 12px solid transparent; border-bottom: 12px solid transparent; border-left: 19px solid #d98559; }
+.fish::before { content: ''; position: absolute; left: 15px; top: 5px; width: 24px; height: 24px; border-radius: 50%; background: rgba(255, 225, 176, .35); }
+.fish span { position: absolute; z-index: 1; top: 10px; left: 10px; width: 4px; height: 4px; background: #263b40; border-radius: 50%; }
+.fishOne { top: 36%; left: 23%; }.fishTwo { top: 51%; right: 17%; transform: scale(.7) scaleX(-1); background: linear-gradient(145deg, #84c9c2, #4e999b); }
+.fishTwo::after { border-left-color: #4e999b; }
+.bubble { position: absolute; border: 1px solid rgba(255,255,255,.7); border-radius: 50%; background: rgba(255,255,255,.1); }
+.bubbleOne { width: 8px; height: 8px; left: 41%; top: 47%; }.bubbleTwo { width: 5px; height: 5px; left: 45%; top: 40%; }.bubbleThree { width: 4px; height: 4px; left: 39%; top: 36%; }
+.caption { position: absolute; right: 2%; bottom: 1%; display: flex; gap: 1rem; color: var(--muted); font-size: .7rem; }
+.caption span:first-child { color: var(--teal-dark); letter-spacing: .08em; }
+.steps { padding: 1rem 0 2rem; border-top: 1px solid var(--border); }
+.sectionLabel { margin: 1.6rem 0 1.7rem; }
+.stepGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+.stepGrid article { border-left: 1px solid var(--border); padding-left: 1.1rem; }
+.stepGrid article > span { color: var(--teal-dark); font-size: .72rem; letter-spacing: .08em; }
+.stepGrid h2 { margin: .55rem 0 .3rem; font-size: 1.16rem; letter-spacing: -.03em; }
+.stepGrid p { color: var(--muted); font-size: .85rem; margin: 0; }
+@media (max-width: 800px) { .hero { grid-template-columns: 1fr; gap: 0; }.copy { padding-bottom: 0; }.art { min-height: 400px; }.tank { height: 300px; }.note { margin-top: 2rem; } }
+@media (max-width: 560px) { .page { padding-top: 1.5rem; }.copy h1 { font-size: clamp(2.55rem, 12vw, 3.5rem); }.art { min-height: 350px; }.tank { height: 265px; }.stepGrid { grid-template-columns: 1fr; gap: 1rem; }.stepGrid article { padding: .2rem 0 .2rem 1rem; }.caption { bottom: 0; right: 0; } }
+@media (prefers-reduced-motion: reduce) { .primary { transition: none; } }

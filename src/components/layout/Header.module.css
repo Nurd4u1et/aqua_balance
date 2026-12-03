@@ -1,0 +1,39 @@
+.header {
+  position: relative;
+  z-index: 2;
+  background: color-mix(in srgb, var(--surface) 92%, transparent);
+  border-bottom: 1px solid var(--border);
+}
+
+.inner {
+  width: min(100% - 2.5rem, var(--content-width));
+  min-height: 76px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+}
+
+.brand { display: inline-flex; align-items: center; gap: .65rem; color: var(--text); font-weight: 750; letter-spacing: -.04em; font-size: 1.1rem; }
+.brandAccent { color: var(--teal); }
+.brandMark { width: 27px; height: 27px; display: grid; place-items: center; border: 2px solid var(--teal); border-radius: 50% 50% 48% 8%; transform: rotate(-45deg); }
+.brandMark span { width: 8px; height: 8px; background: var(--teal); border-radius: 50%; }
+.nav { display: flex; align-items: center; gap: 1.7rem; flex: 1; }
+.navLink { color: var(--muted); font-size: .9rem; transition: color .18s ease; }
+.navLink:hover, .active { color: var(--text); }
+.actions { display: flex; align-items: center; gap: 1.15rem; }
+.themeButton { border: 0; background: transparent; color: var(--muted); font-size: 1.2rem; cursor: pointer; width: 36px; height: 36px; border-radius: 50%; }
+.themeButton:hover { background: var(--surface-soft); color: var(--text); }
+.signIn { color: var(--text); font-size: .9rem; font-weight: 600; }
+.signOutError { max-width: 130px; color: #a94049; font-size: .62rem; }
+.getStarted { border: 0; cursor: pointer; background: var(--navy); color: white; border-radius: 999px; padding: .72rem 1.05rem; font-weight: 650; font-size: .84rem; transition: transform .18s ease, background .18s ease; }
+.getStarted:hover { background: var(--teal-dark); transform: translateY(-1px); }
+
+@media (max-width: 680px) {
+  .inner { width: min(100% - 1.5rem, var(--content-width)); min-height: 68px; gap: .8rem; flex-wrap: wrap; padding: .7rem 0; }
+  .brand { margin-right: auto; }
+  .nav { order: 3; flex-basis: 100%; gap: 1.2rem; }
+  .actions { gap: .65rem; }
+  .signIn { display: none; }
+  .getStarted { padding: .62rem .82rem; }
+}

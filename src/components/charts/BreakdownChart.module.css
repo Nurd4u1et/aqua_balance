@@ -1,0 +1,4 @@
+.card { padding: 1.2rem; border: 1px solid var(--border); border-radius: var(--radius-md); background: var(--surface); }
+.eyebrow { margin: 0 0 1rem; color: var(--teal-dark); font-size: .61rem; letter-spacing: .12em; font-weight: 750; }
+.rows { display: grid; gap: .9rem; }.row > div:first-child { display: flex; justify-content: space-between; color: var(--muted); font-size: .72rem; }.row strong { color: var(--text); }
+.track { height: 6px; overflow: hidden; margin-top: .38rem; border-radius: 999px; background: var(--surface-soft); }.track i { display: block; height: 100%; border-radius: inherit; background: var(--teal); }

@@ -1,0 +1,5 @@
+.page { max-width: 760px; margin: 0 auto; padding: clamp(4rem, 12vw, 8rem) 0 3rem; }
+.code { color: var(--teal-dark); letter-spacing: .13em; font-size: .68rem; font-weight: 750; }
+.page h1 { font-size: clamp(2.2rem, 5vw, 3.8rem); line-height: 1.05; letter-spacing: -.06em; font-weight: 580; margin: 1.1rem 0; }
+.page > p:not(.code) { color: var(--muted); line-height: 1.7; }
+.link { display: inline-flex; gap: .8rem; align-items: center; margin-top: 1rem; color: var(--teal-dark); font-weight: 650; font-size: .9rem; }

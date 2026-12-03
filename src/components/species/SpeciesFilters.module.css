@@ -1,0 +1,11 @@
+.panel { align-self: start; padding: 1.15rem; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-md); }
+.heading { display: flex; align-items: start; justify-content: space-between; gap: .5rem; margin-bottom: .55rem; }
+.heading p { color: var(--teal-dark); margin: 0 0 .28rem; font-size: .63rem; letter-spacing: .13em; font-weight: 750; }
+.heading h2 { margin: 0; font-size: 1.06rem; letter-spacing: -.035em; }
+.heading button { padding: .2rem 0; border: 0; background: transparent; color: var(--teal-dark); font-size: .75rem; font-weight: 650; cursor: pointer; }
+.heading button:hover { text-decoration: underline; }
+.field { display: grid; gap: .4rem; margin-top: 1rem; }
+.field > span { color: var(--muted); font-size: .72rem; font-weight: 600; }
+.field select { width: 100%; min-width: 0; padding: .65rem .55rem; border: 1px solid var(--border); border-radius: 6px; color: var(--text); background: var(--surface); font-size: .78rem; }
+.field select:focus-visible { outline: none; box-shadow: var(--focus-ring); border-color: var(--teal); }
+.available { margin: 1.2rem 0 .1rem; padding-top: .9rem; border-top: 1px solid var(--border); color: var(--muted); font-size: .7rem; }
